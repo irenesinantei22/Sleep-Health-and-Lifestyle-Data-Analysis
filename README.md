@@ -31,6 +31,16 @@ The project uses the publicly available Sleep Health and Lifestyle Dataset from 
 
 Data preparation included standardising BMI categories, creating activity categories, splitting blood pressure into systolic and diastolic values, and investigating missing values and repeated profiles.
 
+## Dataset Source and Attribution
+
+The original dataset used in this project is the [Sleep Health and Lifestyle Dataset](https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset), published on Kaggle by Laksika Tharmalingam.
+
+The original dataset contains 374 records and 13 columns. It was cleaned and transformed for this project to support further analysis using Python, PostgreSQL and Power BI.
+
+**Attribution:** Laksika Tharmalingam — Sleep Health and Lifestyle Dataset, Kaggle.
+
+**Note:** Please refer to the original Kaggle dataset page for its applicable licence and usage conditions.
+
 ## Data Analysis
 
 The analysis explored:
